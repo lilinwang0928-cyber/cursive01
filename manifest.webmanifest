@@ -1,0 +1,15 @@
+{
+ "name": "童謠高山體仿寫本",
+ "short_name": "童謠仿寫",
+ "description": "童謠開星門第一～三冊 42 首，高山體、一般草寫、印刷體六線譜仿寫練習。",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#eef1f9",
+ "theme_color": "#1b2760",
+ "icons": [
+  {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
+  {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"},
+  {"src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+ ]
+}
